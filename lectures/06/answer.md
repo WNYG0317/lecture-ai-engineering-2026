@@ -24,7 +24,25 @@
 
 <!-- 基礎・実装・発展のどれか1つに取り組めば完了です。 -->
 
-- 取り組んだレベル：基礎 / 実装 / 発展
-- やったこと：
+- 取り組んだレベル：発展
+- やったこと：CodexとGoogle DriveのMCPサーバーの接続について
 - 結果：
+  - codexの場合設定ファイルは.jsonではなく`~/.codex/config.toml`で管理される
+  - Google Cloud側でのOAuth設定をする必要がある
+
+    1. Google Cloudプロジェクトを作成
+    2. Google Drive APIを有効化
+    3. Drive MCP APIを有効化
+    4. OAuth 2.0クライアントIDを作成
+    5. AIエージェント用のクライアント設定を有効化
+    6. OAuthスコープを設定
+
+    (AI草案/公式ドキュメント引用)
+  - しかし実際は設定手順が煩雑なため**プラグイン**で接続される
 - 気づき・疑問：
+
+MCPはtoolの直接の書き足しよりは簡単であったが実際はさらに使いやすいプラグインが幅広く採用されているとのことでそちらの仕様が疑問点として残った
+
+* [Google Drive MCPサーバーの構成（日本語）](https://developers.google.com/workspace/drive/api/guides/configure-mcp-server?hl=ja&utm_source=chatgpt.com)
+* [Google Drive MCPツールリファレンス](https://developers.google.com/workspace/drive/api/reference/mcp?utm_source=chatgpt.com)
+* [Codex MCP設定ドキュメント](https://learn.chatgpt.com/docs/extend/mcp?utm_source=chatgpt.com)
